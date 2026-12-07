@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hugh McCullough’s PhD and postdoctoral research in microbial cultivation, metabolic modeling, multi-omics, and workshops.">
+  <meta name="color-scheme" content="light">
+  <title>Projects &amp; Experience | Hugh C. McCullough</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="identity" href="index.html">Hugh C. McCullough, Ph.D.</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">About</a>
+      <a href="projects.html" aria-current="page">Projects &amp; Experience</a>
+      <a href="publications.html">Publications</a>
+      <a href="presentations.html">Presentations</a>
+      <span class="nav-item"><span class="nav-divider" aria-hidden="true">|</span><a href="https://github.com/hughMcCullough/">GitHub</a></span>
+      <a href="https://www.linkedin.com/in/hughcmccullough/">LinkedIn</a>
+      <span class="nav-item"><span class="nav-divider" aria-hidden="true">|</span><a href="beyond-work.html">Beyond Work</a></span>
+    </nav>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+<header class="page-heading projects-heading compact-heading"><h1>Projects &amp; Experience</h1></header><div class="project-layout"><aside class="project-index"><p class="eyebrow">On this page</p><nav aria-label="Project sections"><a class="index-group" href="#postdoc">Postdoctoral work</a><a href="#meta-multi-omics">Meta-Multi-Omics Integration through Metabolic Models</a><a href="#lambda-modeling">Substrate-Explicit Thermodynamic Modeling</a><a href="#wet-lab">Establishment of a wet lab</a><a href="#workshops">Bioinformatics and Modeling Workshop</a><a class="index-group" href="#phd">Doctoral research</a><a href="#chemical-subunits-linkages">Chemical subunits and linkages</a><a href="#culturomics">Culturomics and Phenotyping</a><a href="#metacommunity">Metacommunity culturing and modeling</a></nav></aside><div class="project-content"><section id="postdoc" class="project-group" aria-labelledby="postdoc-heading"><header class="group-heading"><h2 id="postdoc-heading">Postdoctoral work</h2><p>Song Laboratory · University of Nebraska–Lincoln</p></header><article id="meta-multi-omics" class="project" aria-labelledby="meta-multi-omics-heading">
+          <h3 id="meta-multi-omics-heading">Meta-Multi-Omics Integration through Metabolic Models</h3>
+          <!-- EDIT: Research summary supplied by Hugh McCullough. -->
+          <p>Microbiome function is complex and contextual, under different environmental conditions communities of identical membership can have a drastically different phenome. To better understand contextual community metabolism, MEMPIS was previous developed at Pacific Northwest National Laboratory (<a href="https://doi.org/10.1128/msystems.00061-19">Chowdhury et al. 2019</a>). This algorithm identified a minimal set of reactions in a metabolic network which integrated detected metabolites and differentially abundant transcripts from environmental samples.</p>
+          <p>My work in the Song Lab, in part, centered around the extension of this algorithm into a user-friendly Python package and the translation, development, and incorporation of a complementary quantitative formulation, termed qMEMPIS, initially drafted by Dr. Hyun-Seob Song in MATLAB.</p>
+          <p>My work expanded MEMPIS, enabling simultaneous incorporation of metagenomic and metaproteomic features alongside the original metatranscriptomics; improved and automated network visualization allowing for decentralization of central cofactors to enable clearer view of metabolic pathways; visualization of associated gene/transcript/protein abundances and metabolites; visualization of MAG-resolved data and unaggregated feature counts to explore microbial contributions to community function.</p>
+          <p>Alongside development of MEMPIS, I applied MEMPIS to five multi-omics datasets to highlight contextual changes in community metabolism in soil microbiomes subjected to drought and rewetting, spatial gradients in the rhizosphere, fecal microbiomes subjected to antibiotic perturbation, defined consortia of increasing membership, and axenic growth of an organism with different carbon sources. I have additionally served as a consultant/collaborator guiding others on its application to two other datasets.</p>
+          <p>Below are a few examples of MEMPIS outputs:</p>
+                    <div class="gallery project-photo-gallery gallery-three mempis-gallery">
+            <figure class="full-image">
+              <a href="assets/images/meta-multi-omics/flux_network.png" aria-label="View full-size image: Mapping of multi-omics data onto a metabolic network">
+                <img src="assets/images/meta-multi-omics/flux_network.png" alt="Metabolic network with circular and triangular nodes and colored highlights mapping multi-omics data" width="3201" height="2856" loading="lazy">
+              </a>
+              <figcaption>Mapping of multi-omics data onto a metabolic network</figcaption>
+            </figure>
+            <figure class="full-image">
+              <a href="assets/images/meta-multi-omics/decentralized_network.png" aria-label="View full-size image: A decentralized network allowing clear visualization of carbon flux">
+                <img src="assets/images/meta-multi-omics/decentralized_network.png" alt="Decentralized metabolic network with distributed pathways, reaction nodes, and highlighted metabolites" width="3201" height="2856" loading="lazy">
+              </a>
+              <figcaption>A decentralized network allowing clear visualization of carbon flux</figcaption>
+            </figure>
+            <figure class="full-image">
+              <a href="assets/images/meta-multi-omics/metap_cpd00020_adj_rxn_omics_relative_abundance.png" aria-label="View full-size image: Metabolite-associated reactions and mapped proteins by microbial contributors">
+                <img src="assets/images/meta-multi-omics/metap_cpd00020_adj_rxn_omics_relative_abundance.png" alt="Pyruvate-associated reaction protein abundances for Genome A and Genome B, comparing reference and treatment samples" width="977" height="719" loading="lazy">
+              </a>
+              <figcaption>Metabolite-associated reactions and mapped proteins by microbial contributors</figcaption>
+            </figure>
+          </div>
+        </article><article id="lambda-modeling" class="project" aria-labelledby="lambda-modeling-heading">
+          <h3 id="lambda-modeling-heading">Substrate-Explicit Thermodynamic Modeling</h3>
+          <p>During my postdoctoral work, I have become deeply involved in the application and extension of Substrate-Explicit Thermodynamic Modeling (aka Lambda modeling) for the analysis of FTICR-MS data. In this work, I worked closely with my fellow postdoc Manokaran Veeramani, now faculty at IIT-Jodhpur, together we worked on optimizing selection of organic matter to represent respiration rates from samples. Members of the Song Lab involved in thermodynamic modeling also worked on the extension of Lambda modeling to a variety of electron acceptors beyond oxygen. I additionally worked on identifying associations between classes of organic matter, the types and number of putative transformations they may undergo in given contexts, and integration of putative transformations with known metabolic models.</p>
+          <p><a href="publications.html#book-chapters">Related book chapter <span aria-hidden="true">↗</span></a></p>
+          <p><a href="https://github.com/hyunseobsong/lambda/tree/main">Lambda Modeling Github Repository</a></p>
+          <div class="gallery project-photo-gallery gallery-two">
+            <figure class="full-image">
+              <a href="assets/images/lambda-modeling/lambda-presentation.jpg" aria-label="View full-size image: Oral presentation at ASM Missouri Branch Meeting 2026">
+                <img src="assets/images/lambda-modeling/lambda-presentation.jpg" alt="Researcher presenting slides about river sediment characterization and the WHONDRS project" width="960" height="720" loading="lazy">
+              </a>
+              <figcaption>Oral presentation at ASM Missouri Branch Meeting 2026</figcaption>
+            </figure>
+            <figure class="full-image">
+              <a href="assets/images/lambda-modeling/sl-2024-hugh-ess2.jpg" aria-label="View full-size image: Discussing poster at 2024 ESS PI Meeting">
+                <img src="assets/images/lambda-modeling/sl-2024-hugh-ess2.jpg" alt="Hugh McCullough discussing his research poster with attendees at a scientific meeting" width="960" height="720" loading="lazy">
+              </a>
+              <figcaption>Discussing poster at 2024 ESS PI Meeting</figcaption>
+            </figure>
+          </div>
+        </article><article id="wet-lab" class="project" aria-labelledby="wet-lab-heading">
+          <h3 id="wet-lab-heading">Establishment of a wet lab</h3>
+          <!-- EDIT: Wet lab summary supplied by Hugh McCullough. -->
+          <p>During my postdoctoral work in the Song lab, I lead the establishment of an experimental laboratory to supplement the computational research of the lab. This included proposal of the establishment of the lab to the department head and identification and selection of the most suitable vacant laboratory space. I led procurement of laboratory equipment and reagents, including identification of needs, sourcing of competitive quotes, submission of requisitions via SAP Ariba, freight receipt, handling scheduling of warranty repairs and loaner equipment shipping.</p>
+          <p>Beyond physical establishment, I served as a de facto laboratory manager until graduate students felt comfortable submitting their own purchase orders for reagents. Additionally, I established electronic laboratory inventory and material safety data sheet repository.</p>
+          <p>I served as a consultant for research projects in the lab, helping design experiments focused on microbial strain/mutant phenotyping on defined media conditions and plant-pathogen-microbiome interaction studies. I additionally initiated the lab's strain inventory sourcing BSL-1 organisms from the DSMZ, specifically those which are human-derived anaerobic isolates with genome accessions from which we could curate genome-scale metabolic models from phenotypic data done in the lab using defined media and a Biotek 800TSi spectrophotometric 96-well plate reader.</p>
+          <p>I trained students and recorded videos covering SOPs for common laboratory tasks: preparation of media (pipetting, sterile filtering, using the pH probe, pouring agar, etc), autoclave use, use of a biosafety cabinet, use of anaerobic chamber (manually managing gas concentrations, replacement of catalysts, programming transfer cycles, etc). For two summers I designed summer research experiences for undergraduates on microbial phenotyping and bioprocessing.</p>
+          <div class="gallery project-photo-gallery gallery-two">
+            <figure class="full-image">
+              <a href="assets/images/wet-lab/anaerobic-chamber.jpg" aria-label="View full-size image: Anaerobic cultivation equipment.">
+                <img src="assets/images/wet-lab/anaerobic-chamber.jpg" alt="Laboratory room with an anaerobic chamber, gas cylinders, and incubators" width="1600" height="1200" loading="lazy">
+              </a>
+              <figcaption>Anaerobic cultivation equipment.</figcaption>
+            </figure>
+            <figure class="full-image">
+              <a href="assets/images/wet-lab/soil-collection.jpg" aria-label="View full-size image: Soil collection in the field.">
+                <img src="assets/images/wet-lab/soil-collection.jpg" alt="Three researchers standing beside a vehicle in a field during soil collection" width="960" height="720" loading="lazy">
+              </a>
+              <figcaption>Soil collection in the field.</figcaption>
+            </figure>
+          </div>
+        </article><article id="workshops" class="project" aria-labelledby="workshops-heading">
+          <h3 id="workshops-heading">Bioinformatics and Modeling Workshop</h3>
+          <!-- EDIT: Workshop goals and concise curriculum summary. -->
+          <p>I designed and taught a five-day Bioinformatics and Modeling Workshop at the University of Nebraska–Lincoln in summer 2024. The workshop was designed to build participants’ familiarity with bioinformatics, confidence in approaching new analyses, and ability to troubleshoot. Guided practice emphasized understanding workflows and reasoning through problems rather than rote memorization of procedures or tools.</p>
+          <p>Days 1–2 introduced computational environments, high-performance computing, biological databases, and data processing. Day 3 covered genomic workflows, from sequencing quality control to assembly and annotation. Day 4 focused on 16S/ITS community analysis and differential abundance. Day 5 covered network inference, visualization, and data integration, including a NetCom and edgeR case study led by Steve Zhang.</p>
+          <p>While I visited Japan for the 2025 Asian Conference on Mathematical Biology and Annual Meeting of Japanese Society for Mathematical Biology in Kyoto, I also visited Nara Women's University to give a two day workshop for undergraduate students. For this two day workshop, I altered my talks to be more introductory for the undergraduate students and focused primarily on introductions to programming, high-level microbial genomics, and 16S/ITS community analysis.</p>
+          
+          <div class="gallery project-photo-gallery gallery-single">
+            <figure class="full-image">
+              <a href="assets/images/workshops/workshop-2.jpg" aria-label="View full-size image: Workshop participants.">
+                <img src="assets/images/workshops/workshop-2.jpg" alt="Group photograph of workshop participants beneath a Bioinformatics and Modeling Workshop display" width="960" height="346" loading="lazy">
+              </a>
+              <figcaption>Workshop participants.</figcaption>
+            </figure>
+            <figure class="full-image">
+              <a href="assets/images/workshops/workshop-1.jpg" aria-label="View full-size image: Interactive guided session, using ssh, sftp, and submitting SLURM jobs for microbial genomics.">
+                <img src="assets/images/workshops/workshop-1.jpg" alt="Workshop participants using laptops during a guided session on SLURM jobs for microbial genomics" width="960" height="720" loading="lazy">
+              </a>
+              <figcaption>Interactive guided session, using ssh, sftp, and submitting SLURM jobs for microbial genomics.</figcaption>
+            </figure>
+          </div>
+        </article></section>
+<section id="phd" class="project-group" aria-labelledby="phd-heading"><header class="group-heading"><h2 id="phd-heading">Doctoral research</h2><p>Auchtung &amp; Song laboratories · University of Nebraska–Lincoln</p></header><article id="chemical-subunits-linkages" class="project" aria-labelledby="chemical-subunits-linkages-heading">
+          <h3 id="chemical-subunits-linkages-heading">Chemical subunits and linkages</h3>
+          <p>During my doctoral studies, I worked with minibioreactor arrays, cultivating fecal microbiota to assess how microbe-microbe associations change under different contexts, nutrient or antibiotic press perturbations. As my doctoral studies were interrupted by 2020 lockdowns, I began to analyze previously collected data, which showed stark differences in community complexity under different concentrations of supplemented carbohydrates. As a part of this work, I analyzed temporal changes in microbial populations, inferring microbial interactions, and hypothesized that Shannon diversity of substrates, along with their structure may inform the theoretical niche space of these communities. I then designed new media conditions to further probe how supported microbial diversity may relate to substrate diversity metrics.</p>
+          <p>As a part of this project I had developed under the mentorship of Dr. Jennifer Auchtung, I personally ran the bioreactors, performed sampling, DNA extraction, and library preparation, and ran the Nebraska Food for Health Center's Illumina MiSeq. Under the mentorship of Dr. Hyun-Seob Song, I constructed ensemble networks of putative microbial interactions from the temporal data using a sliding window approach to assess changes during community assembly, then applying the <a href="https://doi.org/10.1186/s40168-018-0496-2">seqtime implementation</a> of <a href="https://doi.org/10.1371/journal.pone.0102451">LIMITS</a> to obtain individual adjacency matrices from each window</p>
+          <p><a href="https://doi.org/10.1128/spectrum.02618-24">Read the paper <span aria-hidden="true">↗</span></a></p>
+          <div class="gallery project-photo-gallery gallery-single" style="max-width: 420px;">
+            <figure class="full-image">
+              <a href="assets/images/chemical-subunits-linkages/mbra.jpg?v=35b3b88e" aria-label="View full-size image: Cultivation of fecal microbiota using minibioreactor arrays">
+                <img src="assets/images/chemical-subunits-linkages/mbra.jpg?v=35b3b88e" alt="Laboratory bioreactor apparatus with culture vessels and connected tubing" width="3024" height="3392" loading="lazy">
+              </a>
+              <figcaption>Cultivation of fecal microbiota using minibioreactor arrays</figcaption>
+            </figure>
+          </div>
+        </article><article id="culturomics" class="project" aria-labelledby="culturomics-heading">
+          <h3 id="culturomics-heading">Culturomics and Phenotyping</h3>
+          <!-- EDIT: Culturomics summary supplied by Hugh McCullough. -->
+          <p>During my graduate studies, I contributed to a culturomics effort, isolating microbiota from a collection of fecal samples. Under the motivation of building a defined consortium of microbiota from the bottom-up. I used a variety of culture media and techniques, supplementing with unique compounds or complex fluids (Rumen fluid, blood) to enrich for targeted microbiota, exposing fecal slurries to ethanol to select for spore-forming strains, and using a variety of incubation periods. During this work we obtained hundreds of isolates, for this I characterized their colony morphology, swarming motility on soft agar, and used colony PCR and 16S sequencing to identify the diversity of the strains. From this effort we were able to isolate a handful of fastidious strains of interest belonging to genera such as <em>Roseburia</em>, <em>Phascolarctobacterium</em>, and <em>Parabacteroides</em>.</p>
+          <div class="gallery project-photo-gallery gallery-two">
+            <figure class="full-image">
+              <a href="assets/images/culturomics/culturomics.jpg" aria-label="View full-size image: Assessing colony morphology and swarming motility on soft agar">
+                <img src="assets/images/culturomics/culturomics.jpg" alt="Six labeled agar plates containing microbial colonies" width="1600" height="1200" loading="lazy">
+              </a>
+              <figcaption>Assessing colony morphology and swarming motility on soft agar</figcaption>
+            </figure>
+            <figure class="full-image">
+              <a href="assets/images/culturomics/restreak.jpg" aria-label="View full-size image: Restreaking of isolates from glycerol stocks from strain inventory">
+                <img src="assets/images/culturomics/restreak.jpg" alt="Gloved hand holding an agar plate with streaked microbial isolates" width="4032" height="1960" loading="lazy">
+              </a>
+              <figcaption>Restreaking of isolates from glycerol stocks from strain inventory</figcaption>
+            </figure>
+          </div>
+        </article><article id="metacommunity" class="project" aria-labelledby="metacommunity-heading">
+          <h3 id="metacommunity-heading">Metacommunity culturing and modeling</h3>
+          <!-- EDIT: Metacommunity summary supplied by Hugh McCullough. -->
+          <p>During my graduate studies I studied context-dependency of microbial interactions. Interested in the spatial heterogeneity of the gastrointestinal tract, I wanted to cultivate tractable communities with shared membership but different spatial/nutrient niches. To do this, leverage mucin-coated coverslips, as mucins provide a distinct spatial and nutrient-source for gastrointestinal microbiota. By designing and 3D printing coverslip holders I was able to introduce this niche to continuous flow bottle bioreactors, allowing for cultivation and temporal sampling of planktonic (free-floating) bacteria and sessile (attached) bacteria with replacement of coverslips. By sampling both the bioreactor media and the coverslips I was able to temporally track how both planktonic and sessile communities responded to antibiotic perturbation and using the network inference algorithm <a href="https://doi.org/10.1371/journal.pone.0102451">LIMITS</a>, using the <a href="https://doi.org/10.1186/s40168-018-0496-2">seqtime implementation</a> to infer microbial interactions.</p>
+          <p>For more information on my metacommunity modeling, see my dissertation:</p>
+          <p><a href="https://digitalcommons.unl.edu/dissertations/AAI30575750/">Glycan-Mediated Context Dependency: Influence of Carbohydrate Composition and Mucin-Coated Surfaces on Community Structure and Metacommunity Stability</a></p>
+          <p>This methodology I helped developed has been published in the following book chapter:</p>
+          <p><a href="https://doi.org/10.1007/978-1-0716-5328-9_13">An In Vitro Model for Studying Interactions Between Gastrointestinal Microbes and Planktonic and Sessile Clostridioides difficile Populations</a></p>
+          <div class="gallery project-photo-gallery gallery-scientific">
+            <figure class="full-image">
+              <a href="assets/images/metacommunity/design.jpg" aria-label="View full-size coverslip holder design and bioreactor setup">
+                <img src="assets/images/metacommunity/design.jpg" alt="Composite figure showing a bioreactor design, assembled holder, and culture vessel" width="2448" height="788" loading="lazy">
+              </a>
+              <figcaption>A. Coverslip Holder 3D model B. 3D printed Polypropylene coverslip holder loaded with 1cm<sup>2</sup> coverslips C. Loaded coverslip holder placed inside a 100mL bottle bioreactor with a magnetic stirbar</figcaption>
+            </figure>
+            
+            
+          </div>
+        </article></section></div></div>
+  </main>
+  <footer class="site-footer wrap">
+    <span>Hugh C. McCullough <span class="footer-dot">·</span> Lincoln, Nebraska</span>
+    <a href="mailto:hugh.c.mccullough@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
